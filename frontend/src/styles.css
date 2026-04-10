@@ -1,0 +1,58 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f7f7fb;
+  color: #1c1c29;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #eaf3ff 0%, #f7f7fb 100%);
+}
+
+.app-shell {
+  width: min(720px, 100%);
+  margin: 1.5rem;
+  padding: 2rem;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 28px 80px rgba(30, 45, 90, 0.08);
+}
+
+.app-header {
+  margin-bottom: 1.75rem;
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 2.5vw, 2.75rem);
+}
+
+p {
+  margin: 0;
+  line-height: 1.65;
+  color: #525268;
+}
+
+.startup-card {
+  padding: 1.5rem;
+  border-radius: 18px;
+  background: #f0f7ff;
+  border: 1px solid #dce8ff;
+}
+
+code {
+  display: inline-block;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.35rem;
+  background: #eef5ff;
+  color: #0659fa;
+}
