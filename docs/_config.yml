@@ -1,0 +1,11 @@
+# Jekyll Configuration
+
+document: 
+  title: "Your Site Title"
+  email: "your_email@example.com"
+  description: "A description of your site"
+  baseurl: ""
+  permalink: "pretty"
+
+# Build settings
+theme: minima
