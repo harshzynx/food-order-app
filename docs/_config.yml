@@ -1,0 +1,26 @@
+# Configuration for Jekyll Site
+
+# Title of the site
+title: My Food Order App
+
+# Base URL
+baseurl: ""
+
+# Theme settings
+theme: minima
+
+# Exclude certain files from processing
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+
+# Permalinks
+permalink: pretty
+
+# Markdown settings
+markdown:
+  kramdown:
+    input: GFM
+    syntax_highlighter: rouge
